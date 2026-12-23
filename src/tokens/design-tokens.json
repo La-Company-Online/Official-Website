@@ -1,0 +1,226 @@
+{
+  "primitive": {
+    "color": {
+      "accent": { "$value": "#DFFB0B", "$type": "color", "$description": "Use for the design's high-emphasis accent highlight; do not use as a general background or text color." },
+      "on-accent": { "$value": "#14141A", "$type": "color", "$description": "Use for content placed on the accent color; do not use as an independent text-purpose token." },
+      "success": { "$value": "#127A4B", "$type": "color", "$description": "Use as the source success color; do not apply without a success semantic role." },
+      "on-success": { "$value": "#FFFFFF", "$type": "color", "$description": "Use for content on success surfaces; do not use on unrelated surfaces." },
+      "warning": { "$value": "#9A5B00", "$type": "color", "$description": "Use as the source warning color; do not apply without a warning semantic role." },
+      "on-warning": { "$value": "#FFFFFF", "$type": "color", "$description": "Use for content on warning surfaces; do not use on unrelated surfaces." },
+      "light-primary": { "$value": "#0200B2", "$type": "color", "$description": "Use as the light-theme primary source color; do not use directly in components." },
+      "light-on-primary": { "$value": "#FFFFFF", "$type": "color", "$description": "Use for content on light primary surfaces; do not use outside that pairing." },
+      "light-primary-container": { "$value": "#0400F5", "$type": "color", "$description": "Use as the light-theme primary container source; do not use directly in components." },
+      "light-on-primary-container": { "$value": "#FFFFFF", "$type": "color", "$description": "Use for content on light primary containers; do not use outside that pairing." },
+      "light-secondary": { "$value": "#4E54B4", "$type": "color", "$description": "Use as the light-theme secondary source color; do not use directly in components." },
+      "light-on-secondary": { "$value": "#FFFFFF", "$type": "color", "$description": "Use for content on light secondary surfaces; do not use outside that pairing." },
+      "light-secondary-container": { "$value": "#E0E0FF", "$type": "color", "$description": "Use as the light-theme secondary container source; do not use directly in components." },
+      "light-on-secondary-container": { "$value": "#1C2183", "$type": "color", "$description": "Use for content on light secondary containers; do not use outside that pairing." },
+      "light-tertiary": { "$value": "#6C0000", "$type": "color", "$description": "Use as the light-theme tertiary source color; do not use directly in components." },
+      "light-on-tertiary": { "$value": "#FFFFFF", "$type": "color", "$description": "Use for content on light tertiary surfaces; do not use outside that pairing." },
+      "light-tertiary-container": { "$value": "#FFDAD4", "$type": "color", "$description": "Use as the light-theme tertiary container source; do not use directly in components." },
+      "light-on-tertiary-container": { "$value": "#690000", "$type": "color", "$description": "Use for content on light tertiary containers; do not use outside that pairing." },
+      "light-error": { "$value": "#BA1A1A", "$type": "color", "$description": "Use as the light-theme error source color; do not use directly in components." },
+      "light-on-error": { "$value": "#FFFFFF", "$type": "color", "$description": "Use for content on light error surfaces; do not use outside that pairing." },
+      "light-error-container": { "$value": "#FFDAD6", "$type": "color", "$description": "Use as the light-theme error container source; do not use directly in components." },
+      "light-on-error-container": { "$value": "#93000A", "$type": "color", "$description": "Use for content on light error containers; do not use outside that pairing." },
+      "light-background": { "$value": "#FCFCFD", "$type": "color", "$description": "Use as the light-theme page background source; do not use directly in components." },
+      "light-on-background": { "$value": "#14141A", "$type": "color", "$description": "Use for content over the light page background; do not use outside that pairing." },
+      "light-surface": { "$value": "#FCFCFD", "$type": "color", "$description": "Use as the light-theme surface source; do not use directly in components." },
+      "light-surface-dim": { "$value": "#E4E6EE", "$type": "color", "$description": "Use as the light-theme dim surface source; do not use directly in components." },
+      "light-surface-bright": { "$value": "#FFFFFF", "$type": "color", "$description": "Use as the light-theme bright surface source; do not use directly in components." },
+      "light-surface-container-lowest": { "$value": "#FFFFFF", "$type": "color", "$description": "Use as the lowest light surface-container source; do not use directly in components." },
+      "light-surface-container-low": { "$value": "#F5F6FA", "$type": "color", "$description": "Use as the low light surface-container source; do not use directly in components." },
+      "light-surface-container": { "$value": "#EEF0F6", "$type": "color", "$description": "Use as the default light surface-container source; do not use directly in components." },
+      "light-surface-container-high": { "$value": "#E6E8F0", "$type": "color", "$description": "Use as the high light surface-container source; do not use directly in components." },
+      "light-surface-container-highest": { "$value": "#DCE0EA", "$type": "color", "$description": "Use as the highest light surface-container source; do not use directly in components." },
+      "light-on-surface": { "$value": "#14141A", "$type": "color", "$description": "Use for content over light surfaces; do not use outside that pairing." },
+      "light-surface-variant": { "$value": "#E6E8F0", "$type": "color", "$description": "Use as the light surface-variant source; do not use directly in components." },
+      "light-on-surface-variant": { "$value": "#454756", "$type": "color", "$description": "Use for content over light surface variants; do not use outside that pairing." },
+      "light-outline": { "$value": "#6E7185", "$type": "color", "$description": "Use as the light outline source; do not use directly in components." },
+      "light-outline-variant": { "$value": "#D0D4E0", "$type": "color", "$description": "Use as the light outline-variant source; do not use directly in components." },
+      "light-inverse-surface": { "$value": "#14141A", "$type": "color", "$description": "Use as the light theme's inverse surface source; do not use directly in components." },
+      "light-inverse-on-surface": { "$value": "#F5F6FA", "$type": "color", "$description": "Use for content over the light theme's inverse surface; do not use elsewhere." },
+      "light-inverse-primary": { "$value": "#BFC2FF", "$type": "color", "$description": "Use as the light theme's inverse primary source; do not use directly in components." },
+      "dark-primary": { "$value": "#BFC2FF", "$type": "color", "$description": "Use as the dark-theme primary source color; do not use directly in components." },
+      "dark-on-primary": { "$value": "#0100AC", "$type": "color", "$description": "Use for content on dark primary surfaces; do not use outside that pairing." },
+      "dark-primary-container": { "$value": "#0400F5", "$type": "color", "$description": "Use as the dark-theme primary container source; do not use directly in components." },
+      "dark-on-primary-container": { "$value": "#FFFFFF", "$type": "color", "$description": "Use for content on dark primary containers; do not use outside that pairing." },
+      "dark-secondary": { "$value": "#BFC2FF", "$type": "color", "$description": "Use as the dark-theme secondary source color; do not use directly in components." },
+      "dark-on-secondary": { "$value": "#1C2183", "$type": "color", "$description": "Use for content on dark secondary surfaces; do not use outside that pairing." },
+      "dark-secondary-container": { "$value": "#383E9D", "$type": "color", "$description": "Use as the dark-theme secondary container source; do not use directly in components." },
+      "dark-on-secondary-container": { "$value": "#E0E0FF", "$type": "color", "$description": "Use for content on dark secondary containers; do not use outside that pairing." },
+      "dark-tertiary": { "$value": "#FFB4A8", "$type": "color", "$description": "Use as the dark-theme tertiary source color; do not use directly in components." },
+      "dark-on-tertiary": { "$value": "#690000", "$type": "color", "$description": "Use for content on dark tertiary surfaces; do not use outside that pairing." },
+      "dark-tertiary-container": { "$value": "#970001", "$type": "color", "$description": "Use as the dark-theme tertiary container source; do not use directly in components." },
+      "dark-on-tertiary-container": { "$value": "#FFDAD4", "$type": "color", "$description": "Use for content on dark tertiary containers; do not use outside that pairing." },
+      "dark-error": { "$value": "#FFB4AB", "$type": "color", "$description": "Use as the dark-theme error source color; do not use directly in components." },
+      "dark-on-error": { "$value": "#690005", "$type": "color", "$description": "Use for content on dark error surfaces; do not use outside that pairing." },
+      "dark-error-container": { "$value": "#93000A", "$type": "color", "$description": "Use as the dark-theme error container source; do not use directly in components." },
+      "dark-on-error-container": { "$value": "#FFDAD6", "$type": "color", "$description": "Use for content on dark error containers; do not use outside that pairing." },
+      "dark-background": { "$value": "#0D0D18", "$type": "color", "$description": "Use as the dark-theme page background source; do not use directly in components." },
+      "dark-on-background": { "$value": "#F0F1F7", "$type": "color", "$description": "Use for content over the dark page background; do not use outside that pairing." },
+      "dark-surface": { "$value": "#0D0D18", "$type": "color", "$description": "Use as the dark-theme surface source; do not use directly in components." },
+      "dark-surface-dim": { "$value": "#090912", "$type": "color", "$description": "Use as the dark-theme dim surface source; do not use directly in components." },
+      "dark-surface-bright": { "$value": "#2A2B3A", "$type": "color", "$description": "Use as the dark-theme bright surface source; do not use directly in components." },
+      "dark-surface-container-lowest": { "$value": "#080810", "$type": "color", "$description": "Use as the lowest dark surface-container source; do not use directly in components." },
+      "dark-surface-container-low": { "$value": "#141522", "$type": "color", "$description": "Use as the low dark surface-container source; do not use directly in components." },
+      "dark-surface-container": { "$value": "#1B1C2B", "$type": "color", "$description": "Use as the default dark surface-container source; do not use directly in components." },
+      "dark-surface-container-high": { "$value": "#252636", "$type": "color", "$description": "Use as the high dark surface-container source; do not use directly in components." },
+      "dark-surface-container-highest": { "$value": "#303244", "$type": "color", "$description": "Use as the highest dark surface-container source; do not use directly in components." },
+      "dark-on-surface": { "$value": "#F0F1F7", "$type": "color", "$description": "Use for content over dark surfaces; do not use outside that pairing." },
+      "dark-surface-variant": { "$value": "#303244", "$type": "color", "$description": "Use as the dark surface-variant source; do not use directly in components." },
+      "dark-on-surface-variant": { "$value": "#C2C5D6", "$type": "color", "$description": "Use for content over dark surface variants; do not use outside that pairing." },
+      "dark-outline": { "$value": "#8E92A8", "$type": "color", "$description": "Use as the dark outline source; do not use directly in components." },
+      "dark-outline-variant": { "$value": "#303244", "$type": "color", "$description": "Use as the dark outline-variant source; do not use directly in components." },
+      "dark-inverse-surface": { "$value": "#F0F1F7", "$type": "color", "$description": "Use as the dark theme's inverse surface source; do not use directly in components." },
+      "dark-inverse-on-surface": { "$value": "#14141A", "$type": "color", "$description": "Use for content over the dark theme's inverse surface; do not use elsewhere." },
+      "dark-inverse-primary": { "$value": "#0200B2", "$type": "color", "$description": "Use as the dark theme's inverse primary source; do not use directly in components." }
+    },
+    "radius": {
+      "none": { "$value": "0px", "$type": "dimension", "$description": "Use for explicitly square corners; do not apply when a rounded source style is shown." },
+      "small": { "$value": "6px", "$type": "dimension", "$description": "Use for small corner rounding; do not substitute for a named larger radius." },
+      "default": { "$value": "8px", "$type": "dimension", "$description": "Use for the source default corner rounding; do not use as a spacing value." },
+      "medium": { "$value": "12px", "$type": "dimension", "$description": "Use for medium corner rounding; do not substitute for a named size." },
+      "large": { "$value": "16px", "$type": "dimension", "$description": "Use for large corner rounding; do not apply to square-edged elements." },
+      "extra-large": { "$value": "20px", "$type": "dimension", "$description": "Use for extra-large corner rounding; do not use as a general spacing token." },
+      "full": { "$value": "9999px", "$type": "dimension", "$description": "Use for fully pill-shaped or circular corners; do not apply to ordinary rectangular panels." }
+    },
+    "spacing": {
+      "gutter-extra-small": { "$value": "4px", "$type": "dimension", "$description": "Use for extra-small inline gutters; do not use as a page margin." },
+      "gutter-small": { "$value": "8px", "$type": "dimension", "$description": "Use for small content gutters; do not use for section separation." },
+      "gutter-medium": { "$value": "16px", "$type": "dimension", "$description": "Use for medium content gutters and mobile page margin; do not use as a section spacing substitute." },
+      "gutter-large": { "$value": "24px", "$type": "dimension", "$description": "Use for large content gutters; do not use as a desktop page margin." },
+      "gutter-extra-large": { "$value": "32px", "$type": "dimension", "$description": "Use for extra-large content gutters; do not use as a section spacing substitute." },
+      "section-small": { "$value": "48px", "$type": "dimension", "$description": "Use for small section spacing; do not use for inline gaps." },
+      "section-medium": { "$value": "64px", "$type": "dimension", "$description": "Use for medium section spacing; do not use for inline gaps." },
+      "section-large": { "$value": "96px", "$type": "dimension", "$description": "Use for large section spacing; do not use for inline gaps." },
+      "page-margin-mobile": { "$value": "16px", "$type": "dimension", "$description": "Use as the source mobile page margin; do not use at desktop widths." },
+      "page-margin-desktop": { "$value": "48px", "$type": "dimension", "$description": "Use as the source desktop page margin; do not use at mobile widths." }
+    },
+    "font": {
+      "family-display": { "$value": "Instrument Sans", "$type": "fontFamily", "$description": "Use for display typography; do not use as a monospace face." },
+      "family-headline": { "$value": "Instrument Sans", "$type": "fontFamily", "$description": "Use for headline typography; do not use as a monospace face." },
+      "family-title": { "$value": "Instrument Sans", "$type": "fontFamily", "$description": "Use for title typography; do not use as a monospace face." },
+      "family-body": { "$value": "Instrument Sans", "$type": "fontFamily", "$description": "Use for body typography; do not use as a monospace face." },
+      "family-label": { "$value": "Instrument Sans", "$type": "fontFamily", "$description": "Use for label typography; do not use as a monospace face." },
+      "family-mono": { "$value": "Spline Sans Mono", "$type": "fontFamily", "$description": "Use for monospace content; do not use as the proportional body face." }
+    },
+    "typography": {
+      "display-large": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "64px", "lineHeight": "70px", "letterSpacing": "-1.5px", "fontWeight": "600" }, "$type": "typography", "$description": "Use for large desktop display headings; do not use for body copy." },
+      "display-large-mobile": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "32px", "lineHeight": "38px", "letterSpacing": "-0.75px", "fontWeight": "600" }, "$type": "typography", "$description": "Use for large display headings at mobile sizes; do not use for body copy." },
+      "display-medium": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "48px", "lineHeight": "54px", "letterSpacing": "-1px", "fontWeight": "600" }, "$type": "typography", "$description": "Use for medium display headings; do not use for body copy." },
+      "display-medium-mobile": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "28px", "lineHeight": "34px", "letterSpacing": "-0.5px", "fontWeight": "600" }, "$type": "typography", "$description": "Use for medium display headings at mobile sizes; do not use for body copy." },
+      "headline-large": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "36px", "lineHeight": "42px", "letterSpacing": "-0.75px", "fontWeight": "600" }, "$type": "typography", "$description": "Use for large headlines; do not use for small labels." },
+      "headline-large-mobile": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "24px", "lineHeight": "30px", "letterSpacing": "-0.25px", "fontWeight": "600" }, "$type": "typography", "$description": "Use for large headlines at mobile sizes; do not use for small labels." },
+      "headline-medium": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "28px", "lineHeight": "34px", "letterSpacing": "-0.5px", "fontWeight": "600" }, "$type": "typography", "$description": "Use for medium headlines; do not use for body copy." },
+      "title-large": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "20px", "lineHeight": "28px", "letterSpacing": "-0.2px", "fontWeight": "600" }, "$type": "typography", "$description": "Use for large titles; do not use for long-form body copy." },
+      "title-medium": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "16px", "lineHeight": "24px", "letterSpacing": "0px", "fontWeight": "600" }, "$type": "typography", "$description": "Use for medium titles; do not use for large display headings." },
+      "body-large": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "18px", "lineHeight": "28px", "letterSpacing": "0px", "fontWeight": "400" }, "$type": "typography", "$description": "Use for large body copy; do not use for compact metadata." },
+      "body-medium": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "16px", "lineHeight": "24px", "letterSpacing": "0px", "fontWeight": "400" }, "$type": "typography", "$description": "Use for standard body copy; do not use for display headings." },
+      "body-small": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "14px", "lineHeight": "20px", "letterSpacing": "0px", "fontWeight": "400" }, "$type": "typography", "$description": "Use for supporting body copy; do not use for primary display headings." },
+      "label-large": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "14px", "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }, "$type": "typography", "$description": "Use for prominent labels; do not use for paragraphs." },
+      "label-medium": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "12px", "lineHeight": "16px", "letterSpacing": "0.25px", "fontWeight": "600" }, "$type": "typography", "$description": "Use for standard compact labels; do not use for paragraphs." },
+      "label-small": { "$value": { "fontFamily": "Instrument Sans", "fontSize": "12px", "lineHeight": "14px", "letterSpacing": "0.4px", "fontWeight": "500" }, "$type": "typography", "$description": "Use for small compact labels; do not use for paragraphs." },
+      "mono-medium": { "$value": { "fontFamily": "Spline Sans Mono", "fontSize": "14px", "lineHeight": "20px", "letterSpacing": "0.2px", "fontWeight": "500" }, "$type": "typography", "$description": "Use for medium monospace text; do not use for proportional body copy." },
+      "mono-small": { "$value": { "fontFamily": "Spline Sans Mono", "fontSize": "12px", "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500" }, "$type": "typography", "$description": "Use for small monospace text; do not use for proportional body copy." }
+    },
+    "motion": {
+      "duration-state-change": { "$value": "120ms", "$type": "duration", "$description": "Use for state-change transitions; do not use for surface entry or exit." },
+      "duration-surface-enter": { "$value": "240ms", "$type": "duration", "$description": "Use for surface entry transitions; do not use for state changes." },
+      "duration-surface-exit": { "$value": "150ms", "$type": "duration", "$description": "Use for surface exit transitions; do not use for state changes." },
+      "delay-state-change": { "$value": "0ms", "$type": "duration", "$description": "Use for state-change transition delay; do not add delay unless another source specifies it." },
+      "delay-surface-enter": { "$value": "0ms", "$type": "duration", "$description": "Use for surface entry transition delay; do not add delay unless another source specifies it." },
+      "delay-surface-exit": { "$value": "0ms", "$type": "duration", "$description": "Use for surface exit transition delay; do not add delay unless another source specifies it." },
+      "easing-state-change": { "$value": "cubic-bezier(0.2, 0, 0, 1)", "$type": "cubicBezier", "$description": "Use for state-change transitions; do not use for surface entry or exit." },
+      "easing-surface-enter": { "$value": "cubic-bezier(0.16, 1, 0.3, 1)", "$type": "cubicBezier", "$description": "Use for surface entry transitions; do not use for state changes." },
+      "easing-surface-exit": { "$value": "cubic-bezier(0.4, 0, 1, 1)", "$type": "cubicBezier", "$description": "Use for surface exit transitions; do not use for state changes." }
+    }
+  },
+  "semantic": {
+    "color": {
+      "text": {
+        "primary": { "$value": "{primitive.color.light-on-surface}", "$type": "color", "$description": "Use for primary text on light surfaces; do not use on dark surfaces." },
+        "secondary": { "$value": "{primitive.color.light-on-surface-variant}", "$type": "color", "$description": "Use for secondary text on light surfaces; do not use for primary text." },
+        "dark-primary": { "$value": "{primitive.color.dark-on-surface}", "$type": "color", "$description": "Use for primary text on dark surfaces; do not use on light surfaces." },
+        "dark-secondary": { "$value": "{primitive.color.dark-on-surface-variant}", "$type": "color", "$description": "Use for secondary text on dark surfaces; do not use for primary text." }
+      },
+      "background": {
+        "page": { "$value": "{primitive.color.light-background}", "$type": "color", "$description": "Use for the light page background; do not use for text." },
+        "surface": { "$value": "{primitive.color.light-surface}", "$type": "color", "$description": "Use for light content surfaces; do not use for text." },
+        "dark-page": { "$value": "{primitive.color.dark-background}", "$type": "color", "$description": "Use for the dark page background; do not use for text." },
+        "dark-surface": { "$value": "{primitive.color.dark-surface}", "$type": "color", "$description": "Use for dark content surfaces; do not use for text." }
+      },
+      "action": {
+        "primary": { "$value": "{primitive.color.light-primary}", "$type": "color", "$description": "Use for primary actions in the light theme; do not use for secondary actions." },
+        "on-primary": { "$value": "{primitive.color.light-on-primary}", "$type": "color", "$description": "Use for content on light primary actions; do not use outside that pairing." },
+        "secondary": { "$value": "{primitive.color.light-secondary}", "$type": "color", "$description": "Use for secondary actions in the light theme; do not use for primary actions." },
+        "dark-primary": { "$value": "{primitive.color.dark-primary}", "$type": "color", "$description": "Use for primary actions in the dark theme; do not use for secondary actions." },
+        "dark-on-primary": { "$value": "{primitive.color.dark-on-primary}", "$type": "color", "$description": "Use for content on dark primary actions; do not use outside that pairing." }
+      },
+      "status": {
+        "success": { "$value": "{primitive.color.success}", "$type": "color", "$description": "Use to communicate success; do not use as a decorative accent." },
+        "warning": { "$value": "{primitive.color.warning}", "$type": "color", "$description": "Use to communicate warning; do not use as a decorative accent." },
+        "error": { "$value": "{primitive.color.light-error}", "$type": "color", "$description": "Use to communicate errors in the light theme; do not use as a general accent." }
+      },
+      "border": {
+        "default": { "$value": "{primitive.color.light-outline-variant}", "$type": "color", "$description": "Use for default borders in the light theme; do not use for text." },
+        "focus": { "$value": "{primitive.color.light-primary}", "$type": "color", "$description": "Use for keyboard focus indication; do not use as a general border color." }
+      }
+    },
+    "radius": {
+      "control": { "$value": "{primitive.radius.default}", "$type": "dimension", "$description": "Use for standard controls; do not use for pill controls." },
+      "surface": { "$value": "{primitive.radius.medium}", "$type": "dimension", "$description": "Use for standard content surfaces; do not use for fully rounded controls." },
+      "pill": { "$value": "{primitive.radius.full}", "$type": "dimension", "$description": "Use for pill-shaped controls; do not use for square-edged surfaces." }
+    },
+    "font": {
+      "family-display": { "$value": "{primitive.font.family-display}", "$type": "fontFamily", "$description": "Use for display text; do not use for code." },
+      "family-body": { "$value": "{primitive.font.family-body}", "$type": "fontFamily", "$description": "Use for body text; do not use for code." },
+      "family-mono": { "$value": "{primitive.font.family-mono}", "$type": "fontFamily", "$description": "Use for code-like or explicitly monospace content; do not use for body text." }
+    },
+    "spacing": {
+      "content-inline": { "$value": "{primitive.spacing.gutter-medium}", "$type": "dimension", "$description": "Use for common inline content gaps; do not use as section spacing." },
+      "content-section": { "$value": "{primitive.spacing.section-medium}", "$type": "dimension", "$description": "Use between content sections; do not use for inline gaps." },
+      "page-margin-mobile": { "$value": "{primitive.spacing.page-margin-mobile}", "$type": "dimension", "$description": "Use for mobile page edges; do not use for desktop page edges." },
+      "page-margin-desktop": { "$value": "{primitive.spacing.page-margin-desktop}", "$type": "dimension", "$description": "Use for desktop page edges; do not use for mobile page edges." }
+    },
+    "motion": {
+      "state-change-duration": { "$value": "{primitive.motion.duration-state-change}", "$type": "duration", "$description": "Use for interactive state changes; do not use for entering surfaces." },
+      "state-change-easing": { "$value": "{primitive.motion.easing-state-change}", "$type": "cubicBezier", "$description": "Use for interactive state changes; do not use for entering surfaces." },
+      "surface-enter-duration": { "$value": "{primitive.motion.duration-surface-enter}", "$type": "duration", "$description": "Use when a surface enters; do not use for exit transitions." },
+      "surface-exit-duration": { "$value": "{primitive.motion.duration-surface-exit}", "$type": "duration", "$description": "Use when a surface exits; do not use for entry transitions." }
+    }
+  },
+  "component": {
+    "color": {
+      "button": {
+        "background": {
+          "primary": { "$value": "{semantic.color.action.primary}", "$type": "color", "$description": "Use for primary button backgrounds in light theme; do not use for secondary buttons." },
+          "secondary": { "$value": "{primitive.color.light-secondary-container}", "$type": "color", "$description": "Use for secondary button backgrounds in light theme; do not use for primary buttons." }
+        },
+        "text": {
+          "primary": { "$value": "{semantic.color.action.on-primary}", "$type": "color", "$description": "Use for text on primary buttons; do not use on secondary buttons." },
+          "secondary": { "$value": "{primitive.color.light-on-secondary-container}", "$type": "color", "$description": "Use for text on secondary buttons; do not use on primary buttons." }
+        }
+      },
+      "navigation": {
+        "text": {
+          "default": { "$value": "{semantic.color.text.secondary}", "$type": "color", "$description": "Use for inactive navigation text; do not use for active navigation state." },
+          "active": { "$value": "{semantic.color.text.primary}", "$type": "color", "$description": "Use for active navigation text; do not use for inactive navigation state." }
+        },
+        "background": {
+          "hover": { "$value": "{primitive.color.light-surface-container-low}", "$type": "color", "$description": "Use for the observed navigation hover surface; do not use as a permanent navigation background." }
+        }
+      },
+      "focus": {
+        "ring": { "$value": "{semantic.color.border.focus}", "$type": "color", "$description": "Use for the visible keyboard focus ring; do not remove or replace with an unobserved state color." }
+      }
+    },
+    "radius": {
+      "button": { "$value": "{semantic.radius.control}", "$type": "dimension", "$description": "Use for button corners; do not use for pill buttons." }
+    },
+    "motion": {
+      "button-state-change-duration": { "$value": "{semantic.motion.state-change-duration}", "$type": "duration", "$description": "Use for button state changes; do not use for surface entry." },
+      "navigation-state-change-duration": { "$value": "{semantic.motion.state-change-duration}", "$type": "duration", "$description": "Use for navigation state changes; do not use for surface entry." }
+    }
+  }
+}
