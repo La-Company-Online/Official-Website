@@ -1,42 +1,205 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ProjectCard from "../components/ProjectCard.astro";
+
+const serviceLabels = ["Landing page", "Sitio corporativo", "Tienda online", "Desarrollo a medida"];
+const processSteps = [
+  { number: "01", title: "Cuéntanos qué necesitas", description: "Comparte el contexto, los objetivos y las funcionalidades que estás considerando." },
+  { number: "02", title: "Revisamos el alcance", description: "Definimos qué información hace falta para preparar una propuesta." },
+  { number: "03", title: "Acordamos los siguientes pasos", description: "El alcance, los tiempos y las condiciones quedan pendientes de confirmación." },
+  { number: "04", title: "Recibes una propuesta", description: "La propuesta se prepara después de revisar los detalles del proyecto." },
+];
+const benefits = [
+  { title: "Acepta más proyectos", description: "Contenido pendiente de validar con La Company Online." },
+  { title: "Mantén tus costos bajo control", description: "Contenido pendiente de validar con La Company Online." },
+  { title: "Cuida tu rentabilidad", description: "Contenido pendiente de validar con La Company Online." },
+  { title: "Conserva la relación con tus clientes", description: "Contenido pendiente de validar con La Company Online." },
+];
+const collaborationItems = [
+  "Entregables bajo la identidad de tu agencia — condiciones por confirmar.",
+  "Acuerdos de confidencialidad — disponibilidad por confirmar.",
+  "Comunicación con tu equipo — proceso por confirmar.",
+  "Accesos y archivos de entrega — proceso por confirmar.",
+];
+const questions = [
+  "¿Pueden trabajar bajo la marca de mi agencia?",
+  "¿Cómo se define el precio de un proyecto?",
+  "¿Puedo solicitar una cotización para un proyecto puntual?",
+  "¿Cuáles son los tiempos de desarrollo?",
+  "¿Qué información se necesita para cotizar?",
+  "¿Cómo se gestionan los cambios?",
+  "¿Hay servicios de mantenimiento u hosting?",
+];
 ---
 
-<BaseLayout title="La Company Online" description="Desarrollo web marca blanca para agencias — La Company Online.">
+<BaseLayout title="La Company Online | Desarrollo digital para agencias" description="Conoce los servicios y el proceso de La Company Online para proyectos digitales de agencias.">
   <header class="site-header">
-    <a class="site-header__brand" href="#top" aria-label="La Company Online home">La Company Online</a>
-    <nav aria-label="Main navigation">
-      <a href="#projects">Proyectos</a>
+    <a class="site-header__brand" href="#top" aria-label="La Company Online — inicio">La Company Online</a>
+    <nav aria-label="Navegación principal">
+      <a href="#portafolio">Proyectos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#contacto">Contacto</a>
     </nav>
   </header>
 
   <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
-      <p class="hero__eyebrow">La Company Online</p>
-      <h1 id="hero-title">Desarrollo web marca blanca para agencias</h1>
-      <a class="hero__link" href="#projects">Explorar proyectos <span aria-hidden="true">↘</span></a>
+    <section class="hero section" id="hero" aria-labelledby="hero-title">
+      <div class="hero__content">
+        <p class="eyebrow">La Company Online</p>
+        <h1 id="hero-title">Más proyectos para tu agencia. Menos carga para tu equipo.</h1>
+        <p class="lead">Desarrollo web y proyectos digitales para agencias. El alcance, la disponibilidad y las condiciones se confirman en cada propuesta.</p>
+        <div class="actions">
+          <a class="button button--primary" href="#portafolio">Ver proyectos <span aria-hidden="true">↘</span></a>
+          <a class="button button--secondary" href="#contacto">Hablemos</a>
+        </div>
+        <p class="hero__note">Desarrollo para agencias · Trabajo bajo tu marca y condiciones por confirmar</p>
+      </div>
+      <div class="pending-panel" aria-label="Contenido visual pendiente de aprobación">
+        <p>Contenido visual del hero pendiente</p>
+      </div>
     </section>
 
-    <section class="projects" id="projects" aria-labelledby="projects-title">
-      <div class="projects__heading">
-        <p class="section-label">Portafolio</p>
-        <h2 id="projects-title">Proyectos</h2>
+    <section class="section section--muted" id="portafolio" aria-labelledby="portfolio-title">
+      <div class="section__intro">
+        <div>
+          <p class="eyebrow">Portafolio</p>
+          <h2 id="portfolio-title">Mira lo que podemos construir juntos</h2>
+          <p>Los proyectos y sus detalles se publicarán cuando La Company Online los confirme.</p>
+        </div>
+        <div class="filters" aria-label="Categorías de proyectos">
+          <span>Todos</span><span>Landing pages</span><span>Sitios corporativos</span><span>Tiendas online</span><span>Software</span>
+        </div>
       </div>
-      <ProjectCard title="Contenido de ejemplo" category="Tarjeta de muestra — proyecto pendiente de publicación" />
+      <div class="project-list">
+        <ProjectCard title="Contenido de ejemplo" category="Tarjeta de muestra — proyecto pendiente de publicación" />
+      </div>
+      <div class="section-cta">
+        <p>¿Tienes algo parecido en mente? Hablemos de tu proyecto.</p>
+        <a href="#contacto">Cotizar un proyecto <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section" id="servicios" aria-labelledby="services-title">
+      <div class="section__intro">
+        <p class="eyebrow">Servicios</p>
+        <h2 id="services-title">¿Qué necesita desarrollar tu próximo proyecto?</h2>
+        <p>Revisa las categorías de servicio. El alcance, las funcionalidades, los precios y los tiempos están pendientes de confirmación.</p>
+      </div>
+      <div class="service-list">
+        {serviceLabels.map((service) => (
+          <article class="content-card">
+            <h3>{service}</h3>
+            <p>Descripción, alcance y condiciones pendientes de validación.</p>
+            <p class="pending-label">Precio y tiempos: pendientes de confirmación</p>
+            <a href="#contacto">Consultar servicio</a>
+          </article>
+        ))}
+      </div>
+      <p class="fine-print">No se publican precios ni condiciones hasta que La Company Online los confirme.</p>
+    </section>
+
+    <section class="section section--muted" id="como-funciona" aria-labelledby="process-title">
+      <div class="section__intro">
+        <p class="eyebrow">Proceso</p>
+        <h2 id="process-title">Tú consigues el proyecto. Nosotros te ayudamos a sacarlo adelante.</h2>
+      </div>
+      <ol class="step-list">
+        {processSteps.map((step) => (
+          <li class="content-card">
+            <span class="step-number">{step.number}</span>
+            <h3>{step.title}</h3>
+            <p>{step.description}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="section" id="beneficios" aria-labelledby="benefits-title">
+      <div class="benefits-layout">
+        <div>
+          <p class="eyebrow">Para tu agencia</p>
+          <h2 id="benefits-title">Haz crecer tu agencia con más flexibilidad</h2>
+        </div>
+        <div class="benefit-list">
+          {benefits.map((benefit) => (
+            <article>
+              <h3>{benefit.title}</h3>
+              <p>{benefit.description}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="confidencialidad" aria-labelledby="white-label-title">
+      <div class="collaboration-layout">
+        <div>
+          <p class="eyebrow">Marca blanca y confidencialidad</p>
+          <h2 id="white-label-title">Tu marca al frente. Tu cliente siempre contigo.</h2>
+          <p>La forma de colaboración y sus condiciones están pendientes de confirmación por La Company Online.</p>
+        </div>
+        <ul class="collaboration-list">
+          {collaborationItems.map((item) => <li>{item}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--muted" id="casos-exito" aria-labelledby="cases-title">
+      <div class="section__intro">
+        <p class="eyebrow">Casos de proyecto</p>
+        <h2 id="cases-title">Proyectos que hablan por nuestro trabajo</h2>
+        <p>Los casos, clientes, resultados y detalles de proyecto están pendientes de aprobación y publicación.</p>
+      </div>
+      <div class="case-placeholders">
+        <article class="content-card"><h3>Primer caso de proyecto</h3><p>Contenido pendiente de aprobación: contexto, solución y resultado.</p></article>
+        <article class="content-card"><h3>Segundo caso de proyecto</h3><p>Contenido pendiente de aprobación: contexto, solución y resultado.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="sobre-nosotros" aria-labelledby="about-title">
+      <div class="about-layout">
+        <div>
+          <p class="eyebrow">Sobre La Company Online</p>
+          <h2 id="about-title">El equipo que se suma a tu agencia</h2>
+        </div>
+        <div>
+          <p>La descripción del equipo, su experiencia y su forma de trabajo están pendientes de validación.</p>
+          <p class="pending-label">Información institucional pendiente de aprobación.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted faq" id="faq" aria-labelledby="faq-title">
+      <div class="section__intro">
+        <p class="eyebrow">Preguntas frecuentes</p>
+        <h2 id="faq-title">Resolvamos algunas dudas</h2>
+      </div>
+      <div class="faq-list">
+        {questions.map((question) => (
+          <details class="faq-item">
+            <summary>{question}<span aria-hidden="true">+</span></summary>
+            <p>Respuesta pendiente de confirmación por La Company Online.</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto" aria-labelledby="contact-title">
+      <p class="eyebrow">Contacto</p>
+      <h2 id="contact-title">¿Tienes un proyecto que tu equipo necesita sacar adelante?</h2>
+      <p>Cuéntanos qué necesita tu cliente. Los canales de contacto se añadirán cuando La Company Online los confirme.</p>
+      <p class="pending-label">Canales de contacto pendientes de publicación.</p>
     </section>
   </main>
 
   <footer class="site-footer">
     <p>La Company Online</p>
+    <a href="#top">Volver al inicio</a>
   </footer>
 </BaseLayout>
 
 <style>
-  :global(*) {
-    box-sizing: border-box;
-  }
-
+  :global(*) { box-sizing: border-box; }
   :global(body) {
     margin: 0;
     background: var(--semantic-color-background-page);
@@ -45,106 +208,157 @@ import ProjectCard from "../components/ProjectCard.astro";
   }
 
   .site-header,
+  .site-header nav,
+  .site-footer,
+  .actions,
+  .filters,
+  .section-cta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--primitive-spacing-gutter-medium);
+  }
+
+  .site-header,
   .site-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: var(--primitive-spacing-gutter-medium);
-  padding: var(--primitive-spacing-gutter-large) var(--semantic-spacing-page-margin-mobile);
+    justify-content: space-between;
+    padding: var(--primitive-spacing-gutter-large) var(--semantic-spacing-page-margin-mobile);
   }
 
   .site-header a,
-  .hero__link {
-    color: inherit;
-    text-decoration: none;
-  }
-
-  .site-header__brand {
-    font: var(--primitive-typography-title-medium);
-  }
-
+  .site-footer a,
+  .section a { color: inherit; }
+  .site-header a,
+  .site-footer a { text-decoration: none; }
+  .site-header__brand { font: var(--primitive-typography-title-medium); }
   .site-header nav a,
-  .section-label {
-    color: var(--semantic-color-text-secondary);
-    font: var(--primitive-typography-label-large);
-  }
+  .eyebrow,
+  .step-number { font: var(--primitive-typography-label-large); }
+  .site-header nav a { color: var(--semantic-color-text-secondary); }
 
-  .hero {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-    padding: var(--primitive-spacing-section-large) var(--semantic-spacing-page-margin-mobile);
-    background: var(--semantic-color-background-dark-page);
+  .section {
+    padding: var(--primitive-spacing-section-medium) var(--semantic-spacing-page-margin-mobile);
+  }
+  .section--muted { background: var(--primitive-color-light-surface-container-low); }
+  .section--dark {
+    background: var(--semantic-color-background-dark-surface);
     color: var(--semantic-color-text-dark-primary);
   }
-
-  .hero__eyebrow {
-    margin: 0 0 var(--primitive-spacing-gutter-large);
-    color: var(--primitive-color-accent);
-    font: var(--primitive-typography-label-large);
-  }
-
-  .hero h1 {
-    margin: 0;
-    font: var(--primitive-typography-display-large-mobile);
-    overflow-wrap: anywhere;
-  }
-
-  .hero__link {
+  .section h1,
+  .section h2,
+  .section h3,
+  .site-footer p,
+  .section p { margin-top: 0; }
+  .section h1,
+  .section h2 { font: var(--primitive-typography-display-medium-mobile); }
+  .section h3 { font: var(--primitive-typography-title-large); }
+  .section p { font: var(--primitive-typography-body-medium); }
+  .section__intro { display: flex; flex-direction: column; gap: var(--primitive-spacing-gutter-medium); }
+  .section__intro h2,
+  .section__intro p,
+  .hero h1,
+  .hero p,
+  .contact h2,
+  .contact p { margin-bottom: 0; }
+  .eyebrow { color: var(--semantic-color-text-secondary); }
+  .section--dark .eyebrow { color: var(--semantic-color-text-dark-secondary); }
+  .lead { font: var(--primitive-typography-body-large) !important; }
+  .hero { display: flex; flex-direction: column; gap: var(--primitive-spacing-section-small); }
+  .hero__content { display: flex; flex-direction: column; align-items: flex-start; gap: var(--primitive-spacing-gutter-large); }
+  .hero h1 { overflow-wrap: anywhere; }
+  .hero__note,
+  .pending-label,
+  .fine-print { color: var(--semantic-color-text-secondary); font: var(--primitive-typography-body-small) !important; }
+  .section--dark .pending-label { color: var(--semantic-color-text-dark-secondary); }
+  .button {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: var(--primitive-spacing-gutter-small);
-    margin-top: var(--primitive-spacing-section-medium);
     padding: var(--primitive-spacing-gutter-medium) var(--primitive-spacing-gutter-large);
     border-radius: var(--component-radius-button);
-    background: var(--component-color-button-background-primary);
-    color: var(--component-color-button-text-primary);
     font: var(--primitive-typography-label-large);
+    text-decoration: none;
   }
-
-  a:focus-visible {
-    outline: auto;
-    outline-color: var(--component-color-focus-ring);
+  .button--primary { background: var(--component-color-button-background-primary); color: var(--component-color-button-text-primary) !important; }
+  .pending-panel,
+  .content-card,
+  .faq-list,
+  .faq-item {
+    border-radius: var(--semantic-radius-surface);
+    background: var(--semantic-color-background-surface);
   }
-
-  .projects {
-    padding: var(--primitive-spacing-section-large) var(--semantic-spacing-page-margin-mobile);
-  }
-
-  .projects__heading {
-    margin-bottom: var(--primitive-spacing-section-small);
-  }
-
-  .section-label {
-    margin: 0 0 var(--primitive-spacing-gutter-small);
-  }
-
-  .projects h2 {
-    margin: 0;
-    font: var(--primitive-typography-headline-large);
-  }
-
-  .site-footer {
-    color: var(--semantic-color-text-secondary);
-    font: var(--primitive-typography-body-small);
-  }
-
-  .site-footer p {
-    margin: 0;
-  }
+  .pending-panel { padding: var(--primitive-spacing-section-small) var(--primitive-spacing-gutter-large); color: var(--semantic-color-text-secondary); }
+  .pending-panel p { margin: 0; }
+  .filters { margin-top: var(--primitive-spacing-gutter-large); }
+  .filters span { font: var(--primitive-typography-label-medium); }
+  .project-list,
+  .service-list,
+  .step-list,
+  .benefit-list,
+  .collaboration-list,
+  .case-placeholders,
+  .faq-list { margin: var(--primitive-spacing-section-small) 0 0; }
+  .service-list,
+  .step-list,
+  .benefit-list,
+  .case-placeholders,
+  .faq-list { display: flex; flex-direction: column; gap: var(--primitive-spacing-gutter-medium); }
+  .step-list { padding-left: var(--primitive-spacing-section-small); }
+  .content-card { padding: var(--primitive-spacing-gutter-large); }
+  .content-card h3,
+  .content-card p { margin-bottom: var(--primitive-spacing-gutter-small); }
+  .content-card a { font: var(--primitive-typography-label-large); }
+  .step-number { color: var(--semantic-color-action-primary); }
+  .section-cta { justify-content: space-between; margin-top: var(--primitive-spacing-section-small); }
+  .section-cta p { margin: 0; }
+  .section-cta a { font: var(--primitive-typography-label-large); }
+  .fine-print { margin: var(--primitive-spacing-gutter-large) 0 0 !important; }
+  .benefits-layout,
+  .collaboration-layout,
+  .about-layout { display: flex; flex-direction: column; gap: var(--primitive-spacing-section-small); }
+  .benefits-layout h2,
+  .collaboration-layout h2,
+  .about-layout h2 { margin-bottom: 0; }
+  .benefit-list article { padding-top: var(--primitive-spacing-gutter-medium); }
+  .benefit-list article h3,
+  .benefit-list article p { margin-bottom: var(--primitive-spacing-gutter-small); }
+  .section--dark .collaboration-list { padding-left: var(--primitive-spacing-section-small); }
+  .collaboration-list li { padding: var(--primitive-spacing-gutter-small) 0; }
+  .section--dark .content-card { color: var(--semantic-color-text-dark-primary); background: var(--semantic-color-background-dark-page); }
+  .faq-item { padding: var(--primitive-spacing-gutter-large); }
+  .faq-item + .faq-item { margin-top: var(--primitive-spacing-gutter-small); }
+  .faq-item summary { display: flex; justify-content: space-between; gap: var(--primitive-spacing-gutter-medium); cursor: pointer; font: var(--primitive-typography-title-large); }
+  .faq-item p { margin: var(--primitive-spacing-gutter-medium) 0 0; color: var(--semantic-color-text-secondary); }
+  .contact { display: flex; flex-direction: column; align-items: flex-start; gap: var(--primitive-spacing-gutter-medium); }
+  .site-footer { color: var(--semantic-color-text-secondary); font: var(--primitive-typography-body-small); }
+  .site-footer p { margin-bottom: 0; }
+  a:focus-visible,
+  summary:focus-visible { outline: auto; outline-color: var(--component-color-focus-ring); }
 
   @media (min-width: 48rem) {
     .site-header,
     .site-footer,
-    .hero,
-    .projects {
-      padding-inline: var(--semantic-spacing-page-margin-desktop);
-    }
-
-    .hero h1 {
-      font: var(--primitive-typography-display-large);
-    }
+    .section { padding-inline: var(--semantic-spacing-page-margin-desktop); }
+    .section { padding-block: var(--primitive-spacing-section-large); }
+    .section h1,
+    .section h2 { font: var(--primitive-typography-display-medium); }
+    .hero { flex-direction: row; align-items: center; }
+    .hero__content,
+    .pending-panel { flex: 1; }
+    .service-list,
+    .step-list,
+    .case-placeholders { flex-direction: row; flex-wrap: wrap; align-items: stretch; }
+    .service-list > *,
+    .step-list > *,
+    .case-placeholders > * { flex: 1 1 calc(50% - var(--primitive-spacing-gutter-medium)); }
+    .benefits-layout,
+    .collaboration-layout,
+    .about-layout { flex-direction: row; align-items: flex-start; }
+    .benefits-layout > *,
+    .collaboration-layout > *,
+    .about-layout > * { flex: 1; }
+    .benefit-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .collaboration-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 </style>
