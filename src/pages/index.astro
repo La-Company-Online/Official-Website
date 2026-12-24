@@ -135,4 +135,16 @@ import ProjectCard from "../components/ProjectCard.astro";
     margin: 0;
   }
 
+  @media (min-width: 48rem) {
+    .site-header,
+    .site-footer,
+    .hero,
+    .projects {
+      padding-inline: var(--semantic-spacing-page-margin-desktop);
+    }
+
+    .hero h1 {
+      font: var(--primitive-typography-display-large);
+    }
+  }
 </style>
