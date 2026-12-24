@@ -23,7 +23,7 @@ import ProjectCard from "../components/ProjectCard.astro";
         <p class="section-label">Portafolio</p>
         <h2 id="projects-title">Proyectos</h2>
       </div>
-      <ProjectCard title="Proyecto de ejemplo" category="Detalles del proyecto próximamente" />
+      <ProjectCard title="Contenido de ejemplo" category="Tarjeta de muestra — proyecto pendiente de publicación" />
     </section>
   </main>
 
@@ -46,10 +46,12 @@ import ProjectCard from "../components/ProjectCard.astro";
 
   .site-header,
   .site-footer {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: var(--primitive-spacing-gutter-large) var(--semantic-spacing-page-margin-desktop);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--primitive-spacing-gutter-medium);
+  padding: var(--primitive-spacing-gutter-large) var(--semantic-spacing-page-margin-mobile);
   }
 
   .site-header a,
@@ -73,7 +75,7 @@ import ProjectCard from "../components/ProjectCard.astro";
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
-    padding: var(--primitive-spacing-section-large) var(--semantic-spacing-page-margin-desktop);
+    padding: var(--primitive-spacing-section-large) var(--semantic-spacing-page-margin-mobile);
     background: var(--semantic-color-background-dark-page);
     color: var(--semantic-color-text-dark-primary);
   }
@@ -86,8 +88,8 @@ import ProjectCard from "../components/ProjectCard.astro";
 
   .hero h1 {
     margin: 0;
-    font: var(--primitive-typography-display-large);
-    letter-spacing: -1.5px;
+    font: var(--primitive-typography-display-large-mobile);
+    overflow-wrap: anywhere;
   }
 
   .hero__link {
@@ -102,13 +104,13 @@ import ProjectCard from "../components/ProjectCard.astro";
     font: var(--primitive-typography-label-large);
   }
 
-  .hero__link:focus-visible,
-  .site-header a:focus-visible {
+  a:focus-visible {
+    outline: auto;
     outline-color: var(--component-color-focus-ring);
   }
 
   .projects {
-    padding: var(--primitive-spacing-section-large) var(--semantic-spacing-page-margin-desktop);
+    padding: var(--primitive-spacing-section-large) var(--semantic-spacing-page-margin-mobile);
   }
 
   .projects__heading {
