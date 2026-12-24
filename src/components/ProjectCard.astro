@@ -1,0 +1,39 @@
+---
+interface Props {
+  title: string;
+  category: string;
+}
+
+const { title, category } = Astro.props;
+---
+
+<article class="project-card">
+  <div class="project-card__details">
+    <h3>{title}</h3>
+    <p>{category}</p>
+  </div>
+</article>
+
+<style>
+  .project-card {
+    overflow: hidden;
+    border-radius: var(--semantic-radius-surface);
+    background: var(--semantic-color-background-surface);
+  }
+
+  .project-card__details {
+    padding: var(--primitive-spacing-gutter-large);
+  }
+
+  .project-card h3 {
+    margin: 0;
+    font: var(--primitive-typography-title-large);
+    color: var(--semantic-color-text-primary);
+  }
+
+  .project-card p {
+    margin: var(--primitive-spacing-gutter-extra-small) 0 0;
+    font: var(--primitive-typography-body-small);
+    color: var(--semantic-color-text-secondary);
+  }
+</style>

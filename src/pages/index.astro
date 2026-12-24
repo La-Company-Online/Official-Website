@@ -1,10 +1,136 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import ProjectCard from "../components/ProjectCard.astro";
 ---
 
-<BaseLayout>
-  <main>
-    <h1>La Company Online</h1>
-    <p>Website foundation.</p>
+<BaseLayout title="La Company Online" description="Desarrollo web marca blanca para agencias — La Company Online.">
+  <header class="site-header">
+    <a class="site-header__brand" href="#top" aria-label="La Company Online home">La Company Online</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Proyectos</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="hero__eyebrow">La Company Online</p>
+      <h1 id="hero-title">Desarrollo web marca blanca para agencias</h1>
+      <a class="hero__link" href="#projects">Explorar proyectos <span aria-hidden="true">↘</span></a>
+    </section>
+
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <div class="projects__heading">
+        <p class="section-label">Portafolio</p>
+        <h2 id="projects-title">Proyectos</h2>
+      </div>
+      <ProjectCard title="Proyecto de ejemplo" category="Detalles del proyecto próximamente" />
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <p>La Company Online</p>
+  </footer>
 </BaseLayout>
+
+<style>
+  :global(*) {
+    box-sizing: border-box;
+  }
+
+  :global(body) {
+    margin: 0;
+    background: var(--semantic-color-background-page);
+    color: var(--semantic-color-text-primary);
+    font-family: var(--semantic-font-family-body);
+  }
+
+  .site-header,
+  .site-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--primitive-spacing-gutter-large) var(--semantic-spacing-page-margin-desktop);
+  }
+
+  .site-header a,
+  .hero__link {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .site-header__brand {
+    font: var(--primitive-typography-title-medium);
+  }
+
+  .site-header nav a,
+  .section-label {
+    color: var(--semantic-color-text-secondary);
+    font: var(--primitive-typography-label-large);
+  }
+
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: var(--primitive-spacing-section-large) var(--semantic-spacing-page-margin-desktop);
+    background: var(--semantic-color-background-dark-page);
+    color: var(--semantic-color-text-dark-primary);
+  }
+
+  .hero__eyebrow {
+    margin: 0 0 var(--primitive-spacing-gutter-large);
+    color: var(--primitive-color-accent);
+    font: var(--primitive-typography-label-large);
+  }
+
+  .hero h1 {
+    margin: 0;
+    font: var(--primitive-typography-display-large);
+    letter-spacing: -1.5px;
+  }
+
+  .hero__link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--primitive-spacing-gutter-small);
+    margin-top: var(--primitive-spacing-section-medium);
+    padding: var(--primitive-spacing-gutter-medium) var(--primitive-spacing-gutter-large);
+    border-radius: var(--component-radius-button);
+    background: var(--component-color-button-background-primary);
+    color: var(--component-color-button-text-primary);
+    font: var(--primitive-typography-label-large);
+  }
+
+  .hero__link:focus-visible,
+  .site-header a:focus-visible {
+    outline-color: var(--component-color-focus-ring);
+  }
+
+  .projects {
+    padding: var(--primitive-spacing-section-large) var(--semantic-spacing-page-margin-desktop);
+  }
+
+  .projects__heading {
+    margin-bottom: var(--primitive-spacing-section-small);
+  }
+
+  .section-label {
+    margin: 0 0 var(--primitive-spacing-gutter-small);
+  }
+
+  .projects h2 {
+    margin: 0;
+    font: var(--primitive-typography-headline-large);
+  }
+
+  .site-footer {
+    color: var(--semantic-color-text-secondary);
+    font: var(--primitive-typography-body-small);
+  }
+
+  .site-footer p {
+    margin: 0;
+  }
+
+</style>
